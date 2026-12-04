@@ -1,0 +1,1 @@
+process.env.JWT_ACCESS_SECRET='test-secret';import test from'node:test';import assert from'node:assert/strict';import request from'supertest';import app from'../src/app.js';test('health',async()=>{const r=await request(app).get('/health');assert.equal(r.status,200)});

@@ -1,0 +1,1 @@
+import mongoose from'mongoose';import app from'./app.js';import{cfg}from'./config.js';await mongoose.connect(cfg.mongo);app.listen(cfg.port,()=>console.log('API '+cfg.port));

@@ -1,0 +1,1 @@
+import mongoose from'mongoose';import{cfg}from'./config.js';import User from'./models/User.js';await mongoose.connect(cfg.mongo);await User.deleteMany({email:'admin@example.com'});await User.create({name:'Demo Admin',email:'admin@example.com',password:'ChangeMe123!',role:"Admin"});process.exit();

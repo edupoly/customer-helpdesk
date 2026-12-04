@@ -1,0 +1,1 @@
+import 'dotenv/config';export const cfg={port:+(process.env.PORT||5000),mongo:process.env.MONGODB_URI,access:process.env.JWT_ACCESS_SECRET,refresh:process.env.JWT_REFRESH_SECRET};

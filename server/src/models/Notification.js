@@ -1,0 +1,1 @@
+import mongoose from'mongoose';const s=new mongoose.Schema({user:{type:mongoose.Schema.Types.ObjectId,ref:'User',index:true},message:{type:String,required:true},readAt:Date},{timestamps:true});export default mongoose.model('Notification',s);
